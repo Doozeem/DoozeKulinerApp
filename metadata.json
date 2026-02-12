@@ -1,0 +1,5 @@
+{
+  "name": "Dooze Kuliner",
+  "description": "A simple, responsive Point of Sales application for culinary SMBs featuring a split-screen layout, real-time cart calculation, and receipt printing capabilities.",
+  "requestFramePermissions": []
+}

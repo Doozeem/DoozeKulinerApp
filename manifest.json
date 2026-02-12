@@ -1,0 +1,18 @@
+{
+  "short_name": "Dooze",
+  "name": "Dooze Kuliner POS",
+  "description": "Sistem Kasir UMKM Kuliner Modern & Cepat",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#059669",
+  "background_color": "#f8fafc",
+  "orientation": "any"
+}
